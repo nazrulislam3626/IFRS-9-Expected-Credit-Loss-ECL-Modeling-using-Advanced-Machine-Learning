@@ -36,3 +36,45 @@ The **Isotonic Regression** calibration method outperforms Platt Scaling (Brier 
 
 ## 🛠️ Repository Structure
 
+```text
+.
+├── IFRS_9.ipynb                    # Core pipeline: EDA, SMOTE, 12 models, XGBoost champion, SHAP, PSI
+├── IFRS_9_with_calibration.ipynb   # Extended run: Platt-scaling calibration, 12-month PD, SHAP and PSI
+├── requirements.txt
+└── LICENSE                         # Apache 2.0
+```
+
+## 📊 Data
+
+The notebooks load a public consumer credit dataset (32,581 loans) directly from
+[GitHub](https://raw.githubusercontent.com/LEARNEREA/Data_Science/main/Data/credit_risk_dataset.csv),
+so no data files are stored in this repository. The target is `loan_status` (1 = default).
+
+## ▶️ How to run
+
+**Google Colab (no setup):** open `IFRS_9.ipynb` on GitHub and click the *Open in Colab* badge at the top.
+
+**Locally:**
+
+```bash
+git clone https://github.com/nazrulislam3626/IFRS-9-Expected-Credit-Loss-ECL-Modeling-using-Advanced-Machine-Learning.git
+cd IFRS-9-Expected-Credit-Loss-ECL-Modeling-using-Advanced-Machine-Learning
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook IFRS_9.ipynb
+```
+
+## 📚 Citation
+
+If you use this work, please cite:
+
+```text
+Islam, Mohammed Nazrul. "Explainable and Calibrated Machine Learning Models for Probability of Default:
+An application to Expected Credit Loss under IFRS 9." SSRN, Abstract ID 6443498.
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6443498
+```
+
+## ⚖️ Disclaimer
+
+This is independent research on public data. It does not use any supervised institution's data, and the
+views expressed are the author's own, not those of the Bangladesh Securities and Exchange Commission.
